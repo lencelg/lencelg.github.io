@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <script>
+    (function(){var t=localStorage.getItem('theme');if(!t){t=window.matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light';}
+    document.documentElement.setAttribute('data-theme',t);})();
+  </script>
+  <!-- Website mata -->
+<meta charset="UTF-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+
+<!-- Disable transformation -->
+<meta http-equiv="Cache-Control" content="no-transform" />
+<meta http-equiv="Cache-Control" content="no-siteapp" />
+
+<meta name="theme-color" content="#f8f5f5" />
+<meta name="msapplication-navbutton-color" content="#f8f5f5">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="#f8f5f5">
+
+<!-- Website description -->
+
+<meta name="description" content="2026 总结" />
+
+
+<!-- Website keywords -->
+
+<meta name="keywords" content="2026, lencelg&#39;s blog" />
+
+
+
+
+<!-- Website rss -->
+
+
+<!-- Website favicon -->
+
+<link rel="shortcut icon" type="image/x-icon" href="/favicon.ico?v=3.0.3" />
+
+
+<!-- Canonical, good for google search engine -->
+<link rel="canonical" href="https://lencelg.github.io/2026/12/31/2026-总结/" />
+
+<!-- Fancybox styling -->
+
+<link rel="stylesheet" type="text/css" href="/lib/fancybox/jquery.fancybox.css" />
+
+
+<!-- LaTeX support: renderer is selectable via theme.latex_renderer -->
+
+
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous" />
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"
+  onload="renderMathInElement(document.body, {delimiters: [{left: '$$', right: '$$', display: true},{left: '$', right: '$', display: false},{left: '\\[', right: '\\]', display: true}]});"></script>
+
+
+
+<!-- Mermaid diagram support: mermaid v11 injects its own styles at runtime,
+     and the package ships no standalone stylesheet -->
+
+<!-- Theme styling -->
+<link rel="stylesheet" type="text/css" href="/css/style.css?v=3.0.3" />
+
+<!-- Analytics and push -->
+
+
+
+  
+
+
+
+<!-- LeanCloud Counter -->
+
+
+<script>
+  window.config = {"leancloud":{"app_id":null,"app_key":null,"server_url":null,"cdn":null},"toc":true,"fancybox":true,"latex":true,"latex_renderer":"katex","katex":{"enable":true,"autoRender":true},"mermaid":{"enable":true,"theme":"default"}};
+</script>
+  
+  <title>2026 总结 - lencelg&#39;s blog</title>
+
+<meta name="generator" content="Hexo 8.1.2"></head>
+
+<body>
+  <div class="scrollPercentage"></div>
+  <div id="mobile-navbar" class="mobile-navbar">
+  <div class="mobile-header-logo">
+    <a href="/." class="logo">lencelg&#39;s blog</a>
+  </div>
+  <div class="mobile-navbar-icon">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+  <button id="theme-toggle-mobile" class="theme-toggle mobile-theme-toggle" aria-label="Toggle theme">
+    <svg class="theme-icon-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+      <circle cx="12" cy="12" r="5"/>
+      <line x1="12" y1="1" x2="12" y2="3"/>
+      <line x1="12" y1="21" x2="12" y2="23"/>
+      <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+      <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+      <line x1="1" y1="12" x2="3" y2="12"/>
+      <line x1="21" y1="12" x2="23" y2="12"/>
+      <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+      <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+    </svg>
+    <svg class="theme-icon-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+      <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+    </svg>
+  </button>
+</div>
+
+<nav id="mobile-menu" class="mobile-menu slideout-menu">
+  <ul class="mobile-menu-list">
+    
+    <a href="/">
+      <li class="mobile-menu-item">
+        
+        
+        Home              </li>
+    </a>
+    
+    <a href="/archives/">
+      <li class="mobile-menu-item">
+        
+        
+        Archives              </li>
+    </a>
+    
+    <a href="/tags/">
+      <li class="mobile-menu-item">
+        
+        
+        Tags              </li>
+    </a>
+    
+    <a href="/categories/">
+      <li class="mobile-menu-item">
+        
+        
+        Categories              </li>
+    </a>
+    
+    <a href="/about/">
+      <li class="mobile-menu-item">
+        
+        
+        About              </li>
+    </a>
+    
+  </ul>
+</nav>
+  <div class="container" id="mobile-panel">
+    <header id="header" class="header">
+      <div class="logo-wrapper">  
+  <a href="/." class="logo">lencelg's blog</a>  
+</div>  
+  
+<nav class="site-navbar">
+  
+    <ul id="menu" class="menu">
+      
+        <li class="menu-item">
+          <a class="menu-item-link" href="/">
+            
+            
+              Home
+            
+          </a>
+        </li>
+      
+        <li class="menu-item">
+          <a class="menu-item-link" href="/archives/">
+            
+            
+              Archives
+            
+          </a>
+        </li>
+      
+        <li class="menu-item">
+          <a class="menu-item-link" href="/tags/">
+            
+            
+              Tags
+            
+          </a>
+        </li>
+      
+        <li class="menu-item">
+          <a class="menu-item-link" href="/categories/">
+            
+            
+              Categories
+            
+          </a>
+        </li>
+      
+        <li class="menu-item">
+          <a class="menu-item-link" href="/about/">
+            
+            
+              About
+            
+          </a>
+        </li>
+      
+    </ul>
+  
+  <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">
+    <svg class="theme-icon-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+      <circle cx="12" cy="12" r="5"/>
+      <line x1="12" y1="1" x2="12" y2="3"/>
+      <line x1="12" y1="21" x2="12" y2="23"/>
+      <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+      <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+      <line x1="1" y1="12" x2="3" y2="12"/>
+      <line x1="21" y1="12" x2="23" y2="12"/>
+      <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+      <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+    </svg>
+    <svg class="theme-icon-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+      <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+    </svg>
+  </button>
+</nav>  
+
+    </header>
+    <main id="main" class="main">
+      <div class="content-wrapper">
+        <div id="content" class="content">
+          <article class="post">
+  <header class="post-header">
+    <h1 class="post-title">
+      
+      2026 总结
+      
+    </h1>
+
+    <div class="post-meta">
+      <span class="post-time">
+        2026-12-31
+      </span>
+      
+      
+      <span class="post-category">
+        
+        <a href="/categories/summary/">summary</a>
+        
+      </span>
+      
+      
+      
+      <span class="post-reading-time">
+        3 min
+      </span>
+      
+      
+    </div>
+  </header>
+
+  
+  <div class="post-toc" id="post-toc">
+    <h2 class="post-toc-title">Contents</h2>
+    <div class="post-toc-content">
+      <ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%81%8F%E5%8F%A4%E6%B3%95%E6%97%B6%E4%BB%A3"><span class="toc-number">1.</span> <span class="toc-text">偏古法时代</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%88%9D%E5%85%A5%E9%97%A8"><span class="toc-number">1.1.</span> <span class="toc-text">初入门</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#wiki-time"><span class="toc-number">1.2.</span> <span class="toc-text">wiki time</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%A4%9A%E6%A8%A1%E6%80%81%E5%A4%A7%E8%AF%AD%E8%A8%80%E6%A8%A1%E5%9E%8B%E7%9A%84%E5%86%B2%E5%87%BB"><span class="toc-number">2.</span> <span class="toc-text">多模态大语言模型的冲击</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%BB%A3%E7%A0%81%E4%B9%8B%E5%A4%96"><span class="toc-number">3.</span> <span class="toc-text">代码之外</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%B0%8F%E7%BB%93"><span class="toc-number">4.</span> <span class="toc-text">小结</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#PS"><span class="toc-number">5.</span> <span class="toc-text">PS</span></a></li></ol>
+    </div>
+  </div>
+  
+
+  <div class="post-content">
+    
+    <p>其实这不太算是一年的总结，算是一年多的吧，因为去年没有写（不记得为什么了，不过肯定不是因为懒！）</p>
+<h2 id="偏古法时代"><a href="#偏古法时代" class="headerlink" title="偏古法时代"></a>偏古法时代</h2><h3 id="初入门"><a href="#初入门" class="headerlink" title="初入门"></a>初入门</h3><p>2024年末的时候正式学习cs，不过也是三天打鱼两天晒网，学习历程大致如下：</p>
+<ul>
+<li>B站卖课视频学习</li>
+<li>油管视频学习</li>
+<li>付费教学爬虫学习</li>
+</ul>
+<p>最记得就是Dr. Angela Yu 的《100 Days of Code™: The Complete Python Pro Bootcamp》，当时春节的时候慢慢跟到三十多天就弃坑了<br>是因为其中还会学一些自動化、爬蟲（如 Beautiful Soup、Selenium）、GUI、API 與 Web 框架之类的觉得没用就放弃了</p>
+<h3 id="wiki-time"><a href="#wiki-time" class="headerlink" title="wiki time"></a>wiki time</h3><p>后面就是摆烂到四月份就发现了<a target="_blank" rel="noopener" href="https://csdiy.wiki/">cswiki</a>的教程，然后就是跟着wiki慢慢学习了一年，写了不少的note但是感觉也烂尾了不少</p>
+<p>以前有时候觉得太难了不想干了就放弃了，现在觉得可能以前的心智还不够成熟吧</p>
+<p>在一年的wiki里面学了不少，但也有不少时间是摆烂的，写了不少的note但是现在感觉很多写的都是依托</p>
+<p>写的note涵盖的领域不算少：</p>
+<ul>
+<li>linux</li>
+<li>基础语言语法</li>
+<li>os</li>
+<li>计网</li>
+<li>机器学习</li>
+<li>…</li>
+</ul>
+<p>cswiki之旅也算得上”充实”两个字吧</p>
+<p>大语言模型和agent能力的不断提升，首先是大幅度裁员和编程能力被薄纱的现实冲击</p>
+<p>于是在今年九月份左右就结束了cswiki的旅程，最后一门在cswiki学的课是10-414</p>
+<h2 id="多模态大语言模型的冲击"><a href="#多模态大语言模型的冲击" class="headerlink" title="多模态大语言模型的冲击"></a>多模态大语言模型的冲击</h2><p>借助大语言模型知识学习和应用会变的更快，于是就一直使用网页chat来辅助学习</p>
+<p>首先是跟着<a target="_blank" rel="noopener" href="https://roadmap.sh/">roadmap.sh</a>学了系统设计之类的，接着就是LeetCode time。</p>
+<p>现在在学习后端知识</p>
+<h2 id="代码之外"><a href="#代码之外" class="headerlink" title="代码之外"></a>代码之外</h2><p>人总归还是有生活的，这一年结识了新朋友，参加了有意思的活动，在steam和战网也征战了不少的时间</p>
+<blockquote>
+<p>人每天都会忘记成千上万件事情</p>
+</blockquote>
+<p>快乐的事情很多，也许当初有很多开心的事情，只是不太记得罢了</p>
+<h2 id="小结"><a href="#小结" class="headerlink" title="小结"></a>小结</h2><p>有时候会想到也许以前的自己在向正确的方向努力吧，就像是没有回溯的启发式贪心一样，不知道会走向哪里，但是人生没有定局啊。</p>
+<p>最后是例行的展望未来环节：</p>
+<p>人活在当下，希望明年能认真走好每一步吧。</p>
+<p>人生具有随机性，无论明天是好是坏，这种随机性也许值得我们期待明天的到来吧</p>
+<h2 id="PS"><a href="#PS" class="headerlink" title="PS"></a>PS</h2><p>怎么感觉这篇post有点太严肃了…</p>
+<p>没事，我是打o的，打ow的，平时玩玩t和奶，国服战网ID是<code>三根一起点燃#5713</code>，欢迎o友找我来玩。</p>
+<p>不过我估计也没有打o的人看到这篇post了</p>
+<p><img src="/images/summary/doro.jpg" alt="doro"></p>
+
+    
+  </div>
+
+  
+  <!-- Post Copyright -->
+
+<div class="post-copyright">
+  <p class="copyright-item"><span>Author: </span><a href="https://lencelg.github.io">lencelg from Arcadia Bay</a></p>
+  <p class="copyright-item"><span>Link: </span><a href="https://lencelg.github.io/2026/12/31/2026-%E6%80%BB%E7%BB%93/">https://lencelg.github.io/2026/12/31/2026-%E6%80%BB%E7%BB%93/</a></p>
+  <p class="copyright-item"><span>License: </span><a rel="license" href="http://creativecommons.org/licenses/by-nc/4.0/" target="_blank">知识共享署名-非商业性使用 4.0 国际许可协议</a></p>
+</div>
+
+    
+
+  
+
+  
+  <footer class="post-footer">
+    
+    <div class="post-tags">
+      
+      <a href="/tags/2026/">2026</a>
+      
+    </div>
+    
+      
+  <nav class="post-nav">  
+      
+      
+      <a class="next" href="/2026/12/26/%E5%90%8E%E7%AB%AF%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0%EF%BC%88%E4%B8%80%EF%BC%89/">  
+        <span class="next-text nav-default">后端学习笔记（一）</span>  
+        <span class="prev-text nav-mobile">Next</span>  
+        <i class="iconfont icon-right"></i>  
+      </a>  
+      
+  </nav>  
+  
+
+  </footer>
+  
+
+</article>
+        </div>
+          
+  <div class="comments" id="comments">  
+      
+  </div>  
+  
+
+      </div>
+    </main>
+    <footer id="footer" class="footer">
+      <!-- Social Links -->
+
+<div class="social-links">
+  
+  
+  
+  
+  <a href="mailto:2223544759@qq.com" class="iconfont icon-email" title="email"></a>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  <a target="_blank" rel="noopener" href="https://github.com/lencelg" class="iconfont icon-github" title="github"></a>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+
+  
+</div>
+
+
+
+<div class="copyright">
+  <span class="power-by">
+    Powered by <a class="hexo-link" target="_blank" rel="noopener" href="https://hexo.io/">Hexo</a>
+  </span>
+  <span class="division">|</span>
+  <span class="theme-info">
+    Theme -
+    <a class="theme-link" target="_blank" rel="noopener" href="https://github.com/lencelg/even">Even</a>
+  </span>
+
+  <span class="copyright-year">
+    <span>
+      
+      &copy;
+      
+      2026      
+    </span>
+
+    <span class="heart">
+      <i class="iconfont icon-heart"></i>
+    </span>
+
+    <span class="author">lencelg from Arcadia Bay</span>
+  </span>
+
+</div>
+
+    </footer>
+    <div class="back-to-top" id="back-to-top"> <i class="iconfont icon-up"></i> </div>
+  </div>
+    
+    
+    
+    
+    
+    
+    
+  
+
+  
+
+
+<script type="text/javascript" src="/lib/jquery/jquery.min.js"></script>
+
+<script type="text/javascript" src="/lib/slideout/slideout.js"></script>
+
+<script type="text/javascript" src="/lib/fancybox/jquery.fancybox.pack.js"></script>
+
+
+<!-- Mermaid diagram support -->
+
+<script type="module">
+  import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+  mermaid.initialize({
+    startOnLoad: true,
+    theme: 'default',
+    flowchart: { useMaxWidth: true, htmlLabels: true },
+    sequence: { useMaxWidth: true },
+    gantt: { useMaxWidth: true }
+  });
+</script>
+
+
+  <script type="text/javascript" src="/js/src/even.js?v=3.0.3"></script>
+</body>
+
+</html>
