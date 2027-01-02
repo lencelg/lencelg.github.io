@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <script>
+    (function(){var t=localStorage.getItem('theme');if(!t){t=window.matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light';}
+    document.documentElement.setAttribute('data-theme',t);})();
+  </script>
+  <!-- Website mata -->
+<meta charset="UTF-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+
+<!-- Disable transformation -->
+<meta http-equiv="Cache-Control" content="no-transform" />
+<meta http-equiv="Cache-Control" content="no-siteapp" />
+
+<meta name="theme-color" content="#f8f5f5" />
+<meta name="msapplication-navbutton-color" content="#f8f5f5">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="#f8f5f5">
+
+<!-- Website description -->
+
+<meta name="description" content="快速入门PKGBUILD" />
+
+
+<!-- Website keywords -->
+
+<meta name="keywords" content="arch, lencelg&#39;s blog" />
+
+
+
+
+<!-- Website rss -->
+
+
+<!-- Website favicon -->
+
+<link rel="shortcut icon" type="image/x-icon" href="/favicon.ico?v=3.0.3" />
+
+
+<!-- Canonical, good for google search engine -->
+<link rel="canonical" href="https://lencelg.github.io/2027/01/02/快速入门PKGBUILD/" />
+
+<!-- Fancybox styling -->
+
+<link rel="stylesheet" type="text/css" href="/lib/fancybox/jquery.fancybox.css" />
+
+
+<!-- LaTeX support: renderer is selectable via theme.latex_renderer -->
+
+
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous" />
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"
+  onload="renderMathInElement(document.body, {delimiters: [{left: '$$', right: '$$', display: true},{left: '$', right: '$', display: false},{left: '\\[', right: '\\]', display: true}]});"></script>
+
+
+
+<!-- Mermaid diagram support: mermaid v11 injects its own styles at runtime,
+     and the package ships no standalone stylesheet -->
+
+<!-- Theme styling -->
+<link rel="stylesheet" type="text/css" href="/css/style.css?v=3.0.3" />
+
+<!-- Analytics and push -->
+
+
+
+  
+
+
+
+<!-- LeanCloud Counter -->
+
+
+<script>
+  window.config = {"leancloud":{"app_id":null,"app_key":null,"server_url":null,"cdn":null},"toc":true,"fancybox":true,"latex":true,"latex_renderer":"katex","katex":{"enable":true,"autoRender":true},"mermaid":{"enable":true,"theme":"default"}};
+</script>
+  
+  <title>快速入门PKGBUILD - lencelg&#39;s blog</title>
+
+<meta name="generator" content="Hexo 8.1.2"></head>
+
+<body>
+  <div class="scrollPercentage"></div>
+  <div id="mobile-navbar" class="mobile-navbar">
+  <div class="mobile-header-logo">
+    <a href="/." class="logo">lencelg&#39;s blog</a>
+  </div>
+  <div class="mobile-navbar-icon">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+  <button id="theme-toggle-mobile" class="theme-toggle mobile-theme-toggle" aria-label="Toggle theme">
+    <svg class="theme-icon-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+      <circle cx="12" cy="12" r="5"/>
+      <line x1="12" y1="1" x2="12" y2="3"/>
+      <line x1="12" y1="21" x2="12" y2="23"/>
+      <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+      <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+      <line x1="1" y1="12" x2="3" y2="12"/>
+      <line x1="21" y1="12" x2="23" y2="12"/>
+      <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+      <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+    </svg>
+    <svg class="theme-icon-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+      <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+    </svg>
+  </button>
+</div>
+
+<nav id="mobile-menu" class="mobile-menu slideout-menu">
+  <ul class="mobile-menu-list">
+    
+    <a href="/">
+      <li class="mobile-menu-item">
+        
+        
+        Home              </li>
+    </a>
+    
+    <a href="/archives/">
+      <li class="mobile-menu-item">
+        
+        
+        Archives              </li>
+    </a>
+    
+    <a href="/tags/">
+      <li class="mobile-menu-item">
+        
+        
+        Tags              </li>
+    </a>
+    
+    <a href="/categories/">
+      <li class="mobile-menu-item">
+        
+        
+        Categories              </li>
+    </a>
+    
+    <a href="/about/">
+      <li class="mobile-menu-item">
+        
+        
+        About              </li>
+    </a>
+    
+  </ul>
+</nav>
+  <div class="container" id="mobile-panel">
+    <header id="header" class="header">
+      <div class="logo-wrapper">  
+  <a href="/." class="logo">lencelg's blog</a>  
+</div>  
+  
+<nav class="site-navbar">
+  
+    <ul id="menu" class="menu">
+      
+        <li class="menu-item">
+          <a class="menu-item-link" href="/">
+            
+            
+              Home
+            
+          </a>
+        </li>
+      
+        <li class="menu-item">
+          <a class="menu-item-link" href="/archives/">
+            
+            
+              Archives
+            
+          </a>
+        </li>
+      
+        <li class="menu-item">
+          <a class="menu-item-link" href="/tags/">
+            
+            
+              Tags
+            
+          </a>
+        </li>
+      
+        <li class="menu-item">
+          <a class="menu-item-link" href="/categories/">
+            
+            
+              Categories
+            
+          </a>
+        </li>
+      
+        <li class="menu-item">
+          <a class="menu-item-link" href="/about/">
+            
+            
+              About
+            
+          </a>
+        </li>
+      
+    </ul>
+  
+  <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">
+    <svg class="theme-icon-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+      <circle cx="12" cy="12" r="5"/>
+      <line x1="12" y1="1" x2="12" y2="3"/>
+      <line x1="12" y1="21" x2="12" y2="23"/>
+      <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+      <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+      <line x1="1" y1="12" x2="3" y2="12"/>
+      <line x1="21" y1="12" x2="23" y2="12"/>
+      <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+      <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+    </svg>
+    <svg class="theme-icon-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+      <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+    </svg>
+  </button>
+</nav>  
+
+    </header>
+    <main id="main" class="main">
+      <div class="content-wrapper">
+        <div id="content" class="content">
+          <article class="post">
+  <header class="post-header">
+    <h1 class="post-title">
+      
+      快速入门PKGBUILD
+      
+    </h1>
+
+    <div class="post-meta">
+      <span class="post-time">
+        2027-01-02
+      </span>
+      
+      
+      <span class="post-category">
+        
+        <a href="/categories/linux/">linux</a>
+        
+      </span>
+      
+      
+      
+      <span class="post-reading-time">
+        7 min
+      </span>
+      
+      
+    </div>
+  </header>
+
+  
+  <div class="post-toc" id="post-toc">
+    <h2 class="post-toc-title">Contents</h2>
+    <div class="post-toc-content">
+      <ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%85%83%E6%95%B0%E6%8D%AE"><span class="toc-number">1.</span> <span class="toc-text">元数据</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%BA%90%E7%A0%81%E4%B8%8E%E6%A0%A1%E9%AA%8C"><span class="toc-number">2.</span> <span class="toc-text">源码与校验</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%89%A7%E8%A1%8C%E9%A1%BA%E5%BA%8F"><span class="toc-number">3.</span> <span class="toc-text">执行顺序</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%9C%80%E5%B0%8F%E7%A4%BA%E4%BE%8B"><span class="toc-number">4.</span> <span class="toc-text">最小示例</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%AE%9E%E6%88%98"><span class="toc-number">5.</span> <span class="toc-text">实战</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%99%AE%E9%80%9A%E6%BA%90%E7%A0%81%E5%8C%85"><span class="toc-number">5.1.</span> <span class="toc-text">普通源码包</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BA%8C%E8%BF%9B%E5%88%B6%E9%87%8D%E6%89%93%E5%8C%85"><span class="toc-number">5.2.</span> <span class="toc-text">二进制重打包</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%B0%8F%E7%BB%93"><span class="toc-number">6.</span> <span class="toc-text">小结</span></a></li></ol>
+    </div>
+  </div>
+  
+
+  <div class="post-content">
+    
+    <p>这篇文章主要是关于arch Linux上的PKGBUILD文件的讲解</p>
+<p>Arch 的哲学是 pacman 管理二进制包，PKGBUILD&#x2F;makepkg 管理从源码构建软件包</p>
+<p>PKGBUILD 本质是一段 Bash 脚本 + makepkg 约定的变量和函数，里面定义了包元数据和构建步骤清单</p>
+<p>PS: 为了能够在这里使用高亮，PKGBUILD文件代码块我是用bash的高亮来显示</p>
+<h2 id="元数据"><a href="#元数据" class="headerlink" title="元数据"></a>元数据</h2><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br></pre></td><td class="code"><pre><span class="line">pkgname=foo                <span class="comment"># 包名；若是数组则是 split package</span></span><br><span class="line">pkgver=1.2.3               <span class="comment"># 上游版本</span></span><br><span class="line">pkgrel=1                   <span class="comment"># Arch 打包修订号（改了 PKGBUILD 就 +1）</span></span><br><span class="line">epoch=                     <span class="comment"># 版本比较用的纪元，一般没有</span></span><br><span class="line">pkgdesc=<span class="string">&quot;...&quot;</span></span><br><span class="line"><span class="built_in">arch</span>=(<span class="string">&#x27;x86_64&#x27;</span> <span class="string">&#x27;aarch64&#x27;</span>)  <span class="comment"># 支持的架构，&#x27;any&#x27; 表示与架构无关</span></span><br><span class="line">url=<span class="string">&quot;...&quot;</span></span><br><span class="line">license=(<span class="string">&#x27;GPL-3.0-or-later&#x27;</span>)</span><br><span class="line">depends=(<span class="string">&#x27;glibc&#x27;</span> <span class="string">&#x27;zlib&#x27;</span>)   <span class="comment"># 运行依赖</span></span><br><span class="line">makedepends=(<span class="string">&#x27;meson&#x27;</span> <span class="string">&#x27;ninja&#x27;</span>) <span class="comment"># 构建期依赖</span></span><br><span class="line">checkdepends=(<span class="string">&#x27;...&#x27;</span>)       <span class="comment"># 测试依赖</span></span><br><span class="line">optdepends=(<span class="string">&#x27;python: 某功能&#x27;</span>) <span class="comment"># 可选依赖</span></span><br><span class="line">provides=(<span class="string">&#x27;...&#x27;</span>) conflicts=(<span class="string">&#x27;...&#x27;</span>) replaces=(<span class="string">&#x27;...&#x27;</span>)</span><br><span class="line">options=(<span class="string">&#x27;!strip&#x27;</span> <span class="string">&#x27;!lto&#x27;</span>)  <span class="comment"># makepkg 行为开关</span></span><br></pre></td></tr></table></figure>
+
+<h2 id="源码与校验"><a href="#源码与校验" class="headerlink" title="源码与校验"></a>源码与校验</h2><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line"><span class="built_in">source</span>=(<span class="string">&quot;<span class="variable">$pkgname</span>-<span class="variable">$pkgver</span>.tar.gz::https://.../v<span class="variable">$pkgver</span>.tar.gz&quot;</span></span><br><span class="line">        <span class="string">&#x27;0001-fix.patch&#x27;</span>)</span><br><span class="line">sha256sums=(<span class="string">&#x27;...&#x27;</span> <span class="string">&#x27;SKIP&#x27;</span>)</span><br></pre></td></tr></table></figure>
+
+<p><code>SKIP</code> 表示不校验。看到 <code>SKIP</code> 需要留意</p>
+<h2 id="执行顺序"><a href="#执行顺序" class="headerlink" title="执行顺序"></a>执行顺序</h2><p>makepkg 执行函数的顺序为：</p>
+<figure class="highlight shell"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">pkgver() → prepare() → build() → check() → package()</span><br></pre></td></tr></table></figure>
+
+<h2 id="最小示例"><a href="#最小示例" class="headerlink" title="最小示例"></a>最小示例</h2><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br></pre></td><td class="code"><pre><span class="line">pkgname=mytool</span><br><span class="line">pkgver=1.4.0</span><br><span class="line">pkgrel=1</span><br><span class="line">pkgdesc=<span class="string">&quot;A small tool&quot;</span></span><br><span class="line"><span class="built_in">arch</span>=(<span class="string">&#x27;x86_64&#x27;</span>)</span><br><span class="line">url=<span class="string">&quot;https://example.com/mytool&quot;</span></span><br><span class="line">license=(<span class="string">&#x27;MIT&#x27;</span>)</span><br><span class="line">depends=(<span class="string">&#x27;glibc&#x27;</span>)</span><br><span class="line">makedepends=(<span class="string">&#x27;cmake&#x27;</span> <span class="string">&#x27;ninja&#x27;</span>)</span><br><span class="line"><span class="built_in">source</span>=(<span class="string">&quot;<span class="variable">$pkgname</span>-<span class="variable">$pkgver</span>.tar.gz::https://example.com/mytool-<span class="variable">$pkgver</span>.tar.gz&quot;</span>)</span><br><span class="line">sha256sums=(<span class="string">&#x27;abc123...&#x27;</span>)</span><br><span class="line"></span><br><span class="line"><span class="function"><span class="title">build</span></span>() &#123;</span><br><span class="line">    <span class="built_in">cd</span> <span class="string">&quot;<span class="variable">$pkgname</span>-<span class="variable">$pkgver</span>&quot;</span></span><br><span class="line">    cmake -B build -G Ninja -DCMAKE_INSTALL_PREFIX=/usr</span><br><span class="line">    cmake --build build</span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"><span class="function"><span class="title">check</span></span>() &#123;</span><br><span class="line">    <span class="built_in">cd</span> <span class="string">&quot;<span class="variable">$pkgname</span>-<span class="variable">$pkgver</span>&quot;</span></span><br><span class="line">    ctest --test-dir build</span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"><span class="function"><span class="title">package</span></span>() &#123;</span><br><span class="line">    <span class="built_in">cd</span> <span class="string">&quot;<span class="variable">$pkgname</span>-<span class="variable">$pkgver</span>&quot;</span></span><br><span class="line">    DESTDIR=<span class="string">&quot;<span class="variable">$pkgdir</span>&quot;</span> cmake --install build</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+
+<h2 id="实战"><a href="#实战" class="headerlink" title="实战"></a>实战</h2><p>aur的形式大致有以下几种：</p>
+<table>
+<thead>
+<tr>
+<th>形态</th>
+<th>典型包名</th>
+<th>特征</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>普通源码包</td>
+<td>foo</td>
+<td>下载 release tarball，build() 里按构建系统编译</td>
+</tr>
+<tr>
+<td>VCS 包</td>
+<td>foo-git foo-svn foo-hg foo-bzr foo-cvs foo-darcs</td>
+<td>源码直接拉仓库 HEAD，sha256sums&#x3D;(‘SKIP’)，有 pkgver()</td>
+</tr>
+<tr>
+<td>预编译二进制重打包</td>
+<td>foo-bin；上游官方包也常不带后缀，如 google-chrome、slack-desktop</td>
+<td>下载现成二进制或 .deb&#x2F;.rpm&#x2F;.tar.gz，只解包安装</td>
+</tr>
+<tr>
+<td>AppImage 包</td>
+<td>foo-appimage</td>
+<td>用 –appimage-extract 解包后安装，本质上也是二进制重打包</td>
+</tr>
+<tr>
+<td>复用系统运行时的包装包</td>
+<td>各种 Electron&#x2F;Java 应用</td>
+<td>depends&#x3D;(‘electron’)，只装 JS&#x2F;asar 和启动 wrapper，运行时调用系统 electron&#x2F;java</td>
+</tr>
+<tr>
+<td>纯数据&#x2F;资源包</td>
+<td>ttf-<em>otf-</em> gtk-theme-<em>icon-theme-</em> cursor-*</td>
+<td>arch&#x3D;(‘any’)，没有 build()&#x2F;check()，只把字体、图标、主题装到 &#x2F;usr&#x2F;share</td>
+</tr>
+<tr>
+<td>纯脚本包</td>
+<td>各种 -sh 或任意名</td>
+<td>把 shell&#x2F;python 脚本 install -Dm755 到 &#x2F;usr&#x2F;bin</td>
+</tr>
+<tr>
+<td>DKMS 内核模块</td>
+<td>foo-dkms</td>
+<td>只装模块源码到 &#x2F;usr&#x2F;src，真正编译在用户安装时针对当前内核发生</td>
+</tr>
+<tr>
+<td>元包</td>
+<td>foo-meta</td>
+<td>只有 depends，package() 几乎为空，用来拉一组包</td>
+</tr>
+<tr>
+<td>Split package</td>
+<td>一个 PKGBUILD 出多个包</td>
+<td>pkgname&#x3D;(‘foo’ ‘foo-libs’ ‘foo-docs’) + package_foo() 等</td>
+</tr>
+<tr>
+<td>补丁&#x2F;fork 变体</td>
+<td>foo-wayland、ungoogled-chromium、librewolf</td>
+<td>名字不统一，特征是 prepare() 里大量 patch 或改编译参数</td>
+</tr>
+<tr>
+<td>旧版本&#x2F;兼容包</td>
+<td>gcc12、python311、openssl-1.1、libpng15</td>
+<td>单独装旧版本，避免和系统新版冲突，常带 provides&#x2F;conflicts</td>
+</tr>
+</tbody></table>
+<p>AUR 规范对部分后缀有要求：</p>
+<ul>
+<li>VCS 包用 -git&#x2F;-svn 等后缀</li>
+<li>预编译二进制重打包通常用 -bin</li>
+<li>内核模块用 -dkms</li>
+<li>其他如 -meta、-appimage、-wayland 是社区习惯。</li>
+</ul>
+<p>下面介绍普通的源码包和二进制重打包</p>
+<h3 id="普通源码包"><a href="#普通源码包" class="headerlink" title="普通源码包"></a>普通源码包</h3><p>下面是niri-git的PKGBUILD，相信现在理解这份PKGBUILD已经是esay了</p>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br><span class="line">32</span><br><span class="line">33</span><br><span class="line">34</span><br><span class="line">35</span><br><span class="line">36</span><br><span class="line">37</span><br><span class="line">38</span><br><span class="line">39</span><br><span class="line">40</span><br><span class="line">41</span><br><span class="line">42</span><br><span class="line">43</span><br><span class="line">44</span><br><span class="line">45</span><br><span class="line">46</span><br><span class="line">47</span><br><span class="line">48</span><br><span class="line">49</span><br><span class="line">50</span><br><span class="line">51</span><br><span class="line">52</span><br><span class="line">53</span><br><span class="line">54</span><br><span class="line">55</span><br><span class="line">56</span><br><span class="line">57</span><br><span class="line">58</span><br><span class="line">59</span><br><span class="line">60</span><br><span class="line">61</span><br><span class="line">62</span><br><span class="line">63</span><br><span class="line">64</span><br><span class="line">65</span><br><span class="line">66</span><br><span class="line">67</span><br><span class="line">68</span><br><span class="line">69</span><br><span class="line">70</span><br><span class="line">71</span><br><span class="line">72</span><br><span class="line">73</span><br><span class="line">74</span><br><span class="line">75</span><br><span class="line">76</span><br></pre></td><td class="code"><pre><span class="line"><span class="comment"># Maintainer: cosmo &lt;aur@dawnson.is&gt;</span></span><br><span class="line"><span class="comment"># Maintainer: FreeFull &lt;jazz2rulez@gmail.com&gt;</span></span><br><span class="line"><span class="comment"># Contributor: Julius Michaelis &lt;gitter@liftm.de.de&gt;</span></span><br><span class="line"><span class="comment"># Contributor: Nebulosa  &lt;nebulosa2007-at-yandex-dot-ru&gt;</span></span><br><span class="line"></span><br><span class="line"><span class="comment">## The following variable can be customized at build time.</span></span><br><span class="line"><span class="comment">## Use env or export to change at your wish</span></span><br><span class="line"><span class="comment">##</span></span><br><span class="line"><span class="comment">##   Example: env _sccache=y makepkg -sc</span></span><br><span class="line"><span class="comment">##</span></span><br><span class="line"><span class="comment">## Default is: None =&gt; not use sccache</span></span><br><span class="line"><span class="comment">##</span></span><br><span class="line"><span class="comment">## More info: https://github.com/mozilla/sccache</span></span><br><span class="line">: <span class="variable">$&#123;_sccache:=&#125;</span></span><br><span class="line"></span><br><span class="line">pkgname=niri-git</span><br><span class="line">pkgver=26.04.r395.g7ad955d</span><br><span class="line">pkgrel=2</span><br><span class="line">pkgdesc=<span class="string">&quot;Scrollable-tiling Wayland compositor&quot;</span></span><br><span class="line"><span class="built_in">arch</span>=(x86_64 aarch64)</span><br><span class="line">url=<span class="string">&quot;https://github.com/niri-wm/<span class="variable">$&#123;pkgname%-git&#125;</span>&quot;</span></span><br><span class="line">license=(GPL-3.0-or-later)</span><br><span class="line">depends=(cairo glib2 libdisplay-info libinput libpipewire libxkbcommon mesa pango pixman seatd)</span><br><span class="line">makedepends=(clang rust git)</span><br><span class="line">[[ -n <span class="string">&quot;<span class="variable">$&#123;_sccache&#125;</span>&quot;</span> ]] &amp;&amp; makedepends+=(sccache)</span><br><span class="line">optdepends=(<span class="string">&#x27;fuzzel: application launcher similar to rofi drun mode&#x27;</span></span><br><span class="line">            <span class="string">&#x27;waybar: highly customizable Wayland bar&#x27;</span></span><br><span class="line">            <span class="string">&#x27;alacritty: a cross-platform OpenGL terminal emulator&#x27;</span></span><br><span class="line">            <span class="string">&#x27;mako: notification daemon for Wayland&#x27;</span></span><br><span class="line">            <span class="string">&#x27;swaybg: wallpaper tool for Wayland compositors&#x27;</span></span><br><span class="line">            <span class="string">&#x27;swaylock: screen locker for Wayland&#x27;</span></span><br><span class="line">            <span class="string">&#x27;xdg-desktop-portal-gtk: implements most of the basic functionality&#x27;</span></span><br><span class="line">            <span class="string">&#x27;xdg-desktop-portal-gnome: screencasting support&#x27;</span></span><br><span class="line">            <span class="string">&#x27;gnome-keyring: implements the secret portal, for certain apps to work&#x27;</span></span><br><span class="line">            <span class="string">&#x27;polkit-gnome: when apps need to ask for root permissions&#x27;</span>)</span><br><span class="line">provides=(<span class="string">&quot;<span class="variable">$&#123;pkgname%-git&#125;</span>=<span class="variable">$&#123;pkgver&#125;</span>&quot;</span> wayland-compositor)</span><br><span class="line">conflicts=(<span class="string">&quot;<span class="variable">$&#123;pkgname%-git&#125;</span>-bin&quot;</span> <span class="string">&quot;<span class="variable">$&#123;pkgname%-git&#125;</span>&quot;</span>)</span><br><span class="line">options=(!debug !lto !strip)</span><br><span class="line"><span class="built_in">source</span>=(<span class="string">&quot;<span class="variable">$&#123;pkgname%-git&#125;</span>::git+<span class="variable">$url</span>.git&quot;</span>)</span><br><span class="line">b2sums=(<span class="string">&#x27;SKIP&#x27;</span>)</span><br><span class="line"></span><br><span class="line"><span class="function"><span class="title">pkgver</span></span>() &#123;</span><br><span class="line">  <span class="built_in">cd</span> <span class="string">&quot;<span class="variable">$&#123;pkgname%-git&#125;</span>&quot;</span></span><br><span class="line">  git describe --long --tags --abbrev=7 | sed <span class="string">&#x27;s/\([^-]*-g\)/r\1/;s/-/./g;s/^v//&#x27;</span></span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"><span class="function"><span class="title">prepare</span></span>() &#123;</span><br><span class="line">  <span class="built_in">cd</span> <span class="string">&quot;<span class="variable">$&#123;pkgname%-git&#125;</span>&quot;</span></span><br><span class="line">  <span class="comment"># Tuning cargo</span></span><br><span class="line">  <span class="built_in">export</span> CARGO_HOME=<span class="string">&quot;<span class="variable">$&#123;srcdir&#125;</span>/<span class="variable">$&#123;pkgname%-git&#125;</span>/.cargo&quot;</span>    <span class="comment"># Download all to src directory, not in ~/.cargo</span></span><br><span class="line"></span><br><span class="line">  cargo fetch --locked --target <span class="string">&quot;<span class="subst">$(rustc -vV | sed -n &#x27;s/host: //p&#x27;)</span>&quot;</span></span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"><span class="function"><span class="title">build</span></span>() &#123;</span><br><span class="line">  <span class="built_in">cd</span> <span class="string">&quot;<span class="variable">$&#123;pkgname%-git&#125;</span>&quot;</span></span><br><span class="line"></span><br><span class="line">  <span class="comment"># Tuning rust compiler</span></span><br><span class="line">  [[ -n <span class="string">&quot;<span class="variable">$&#123;_sccache&#125;</span>&quot;</span> ]] &amp;&amp; <span class="built_in">export</span> RUSTC_WRAPPER=sccache  <span class="comment"># If $_sccache not empty, build using binary cache</span></span><br><span class="line"></span><br><span class="line">  <span class="comment"># Tuning cargo</span></span><br><span class="line">  <span class="built_in">export</span> CARGO_HOME=<span class="string">&quot;<span class="variable">$&#123;srcdir&#125;</span>/<span class="variable">$&#123;pkgname%-git&#125;</span>/.cargo&quot;</span>    <span class="comment"># Use downloaded earlier from src directory, not from ~/.cargo</span></span><br><span class="line">  <span class="built_in">export</span> CARGO_TARGET_DIR=target                        <span class="comment"># Place the output in target relative to the current directory</span></span><br><span class="line"></span><br><span class="line">  cargo build --frozen --release</span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"><span class="function"><span class="title">package</span></span>() &#123;</span><br><span class="line">  <span class="built_in">cd</span> <span class="string">&quot;<span class="variable">$&#123;pkgname%-git&#125;</span>&quot;</span></span><br><span class="line">  install -Dm755 <span class="string">&quot;target/release/<span class="variable">$&#123;pkgname%-git&#125;</span>&quot;</span>                       -t <span class="string">&quot;<span class="variable">$&#123;pkgdir&#125;</span>/usr/bin/&quot;</span></span><br><span class="line">  install -Dm755 <span class="string">&quot;resources/<span class="variable">$&#123;pkgname%-git&#125;</span>-session&quot;</span>                    -t <span class="string">&quot;<span class="variable">$&#123;pkgdir&#125;</span>/usr/bin/&quot;</span></span><br><span class="line">  install -Dm644 resources/default-config.kdl                         -t <span class="string">&quot;<span class="variable">$&#123;pkgdir&#125;</span>/usr/share/doc/niri&quot;</span></span><br><span class="line">  install -Dm644 <span class="string">&quot;resources/<span class="variable">$&#123;pkgname%-git&#125;</span>.desktop&quot;</span>                    -t <span class="string">&quot;<span class="variable">$&#123;pkgdir&#125;</span>/usr/share/wayland-sessions/&quot;</span></span><br><span class="line">  install -Dm644 <span class="string">&quot;resources/<span class="variable">$&#123;pkgname%-git&#125;</span>-portals.conf&quot;</span>               -t <span class="string">&quot;<span class="variable">$&#123;pkgdir&#125;</span>/usr/share/xdg-desktop-portal/&quot;</span></span><br><span class="line">  install -Dm644 <span class="string">&quot;resources/<span class="variable">$&#123;pkgname%-git&#125;</span>&quot;</span>&#123;.service,-shutdown.target&#125; -t <span class="string">&quot;<span class="variable">$&#123;pkgdir&#125;</span>/usr/lib/systemd/user/&quot;</span></span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+
+<h3 id="二进制重打包"><a href="#二进制重打包" class="headerlink" title="二进制重打包"></a>二进制重打包</h3><p>下面以magpie的PKGBUILD为例</p>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br><span class="line">32</span><br><span class="line">33</span><br><span class="line">34</span><br><span class="line">35</span><br><span class="line">36</span><br><span class="line">37</span><br><span class="line">38</span><br><span class="line">39</span><br><span class="line">40</span><br><span class="line">41</span><br><span class="line">42</span><br><span class="line">43</span><br><span class="line">44</span><br><span class="line">45</span><br><span class="line">46</span><br><span class="line">47</span><br><span class="line">48</span><br><span class="line">49</span><br><span class="line">50</span><br><span class="line">51</span><br><span class="line">52</span><br><span class="line">53</span><br><span class="line">54</span><br><span class="line">55</span><br><span class="line">56</span><br><span class="line">57</span><br><span class="line">58</span><br></pre></td><td class="code"><pre><span class="line"><span class="comment"># Maintainer: czyt &lt;czytcn@gmail.com&gt;</span></span><br><span class="line">pkgname=magpie-bin</span><br><span class="line">pkgver=0.1.8249</span><br><span class="line">pkgrel=1</span><br><span class="line">pkgdesc=<span class="string">&quot;One place to pick every AI coding agent&#x27;s model: Codex, Claude Code, Gemini CLI and more&quot;</span></span><br><span class="line"><span class="built_in">arch</span>=(<span class="string">&#x27;x86_64&#x27;</span> <span class="string">&#x27;aarch64&#x27;</span>)</span><br><span class="line">url=<span class="string">&quot;https://usemagpie.ai&quot;</span></span><br><span class="line">license=(<span class="string">&#x27;MIT&#x27;</span>)</span><br><span class="line">depends=(<span class="string">&#x27;glib2&#x27;</span> <span class="string">&#x27;gtk3&#x27;</span> <span class="string">&#x27;gdk-pixbuf2&#x27;</span> <span class="string">&#x27;hicolor-icon-theme&#x27;</span> <span class="string">&#x27;libsoup3&#x27;</span> <span class="string">&#x27;libx11&#x27;</span> <span class="string">&#x27;webkit2gtk-4.1&#x27;</span>)</span><br><span class="line"><span class="comment"># Upstream installs its binary as `magpie`, which is also the binary of the</span></span><br><span class="line"><span class="comment"># unrelated AUR package magpie (an IPv6 NDP proxy).</span></span><br><span class="line">provides=(<span class="string">&#x27;magpie&#x27;</span>)</span><br><span class="line">conflicts=(<span class="string">&#x27;magpie&#x27;</span>)</span><br><span class="line">options=(<span class="string">&#x27;!strip&#x27;</span> <span class="string">&#x27;!debug&#x27;</span>)</span><br><span class="line"></span><br><span class="line"><span class="comment"># The desktop build of magpie (needs GTK 3 + WebKitGTK 4.1); the static</span></span><br><span class="line"><span class="comment"># terminal build ships as the separate magpie-cli-bin package.</span></span><br><span class="line"><span class="built_in">source</span>=(</span><br><span class="line">    <span class="string">&quot;magpie-<span class="variable">$&#123;pkgver&#125;</span>-LICENSE::https://raw.githubusercontent.com/yetone/magpie/v<span class="variable">$&#123;pkgver&#125;</span>/LICENSE&quot;</span></span><br><span class="line">    <span class="string">&quot;magpie-icon-<span class="variable">$&#123;pkgver&#125;</span>.png::https://usemagpie.ai/img/icon-256.png&quot;</span></span><br><span class="line">)</span><br><span class="line">source_x86_64=(</span><br><span class="line">    <span class="string">&quot;magpie-<span class="variable">$&#123;pkgver&#125;</span>-amd64::https://github.com/yetone/magpie-releases/releases/download/v<span class="variable">$&#123;pkgver&#125;</span>/magpie-linux-amd64&quot;</span></span><br><span class="line">)</span><br><span class="line">source_aarch64=(</span><br><span class="line">    <span class="string">&quot;magpie-<span class="variable">$&#123;pkgver&#125;</span>-arm64::https://github.com/yetone/magpie-releases/releases/download/v<span class="variable">$&#123;pkgver&#125;</span>/magpie-linux-arm64&quot;</span></span><br><span class="line">)</span><br><span class="line">sha256sums=(<span class="string">&#x27;79d2c8444715d4bc453ec4f8a0aaf2051a4c1ee5ac08f5bd2e5848aef87c7572&#x27;</span></span><br><span class="line">            <span class="string">&#x27;57437c6596e05a8fcfc42d4288c030aa00ed86b69fe35d464d69d7026150c704&#x27;</span>)</span><br><span class="line">sha256sums_x86_64=(<span class="string">&#x27;057e29ebb721abcabae924c2f24afc1a29cdff13edbf78946f7a746dbc129672&#x27;</span>)</span><br><span class="line">sha256sums_aarch64=(<span class="string">&#x27;377ceab9405f99e0a0f304b388543b86295b72d71223253e6059c849b2c2c613&#x27;</span>)</span><br><span class="line"></span><br><span class="line"><span class="function"><span class="title">package</span></span>() &#123;</span><br><span class="line">    <span class="built_in">local</span> _suffix</span><br><span class="line">    <span class="keyword">case</span> <span class="string">&quot;<span class="variable">$CARCH</span>&quot;</span> <span class="keyword">in</span></span><br><span class="line">        x86_64)  _suffix=amd64 ;;</span><br><span class="line">        aarch64) _suffix=arm64 ;;</span><br><span class="line">    <span class="keyword">esac</span></span><br><span class="line"></span><br><span class="line">    install -Dm755 <span class="string">&quot;<span class="variable">$&#123;srcdir&#125;</span>/magpie-<span class="variable">$&#123;pkgver&#125;</span>-<span class="variable">$&#123;_suffix&#125;</span>&quot;</span> <span class="string">&quot;<span class="variable">$&#123;pkgdir&#125;</span>/usr/bin/magpie&quot;</span></span><br><span class="line"></span><br><span class="line">    install -Dm644 <span class="string">&quot;<span class="variable">$&#123;srcdir&#125;</span>/magpie-icon-<span class="variable">$&#123;pkgver&#125;</span>.png&quot;</span> \</span><br><span class="line">        <span class="string">&quot;<span class="variable">$&#123;pkgdir&#125;</span>/usr/share/icons/hicolor/256x256/apps/magpie.png&quot;</span></span><br><span class="line">    install -Dm644 <span class="string">&quot;<span class="variable">$&#123;srcdir&#125;</span>/magpie-<span class="variable">$&#123;pkgver&#125;</span>-LICENSE&quot;</span> \</span><br><span class="line">        <span class="string">&quot;<span class="variable">$&#123;pkgdir&#125;</span>/usr/share/licenses/magpie-bin/LICENSE&quot;</span></span><br><span class="line"></span><br><span class="line">    install -dm755 <span class="string">&quot;<span class="variable">$&#123;pkgdir&#125;</span>/usr/share/applications&quot;</span></span><br><span class="line">    <span class="built_in">cat</span> &gt; <span class="string">&quot;<span class="variable">$&#123;pkgdir&#125;</span>/usr/share/applications/magpie.desktop&quot;</span> &lt;&lt;<span class="string">&#x27;EOF&#x27;</span></span><br><span class="line">[Desktop Entry]</span><br><span class="line">Type=Application</span><br><span class="line">Name=magpie</span><br><span class="line">Comment=Every agent<span class="string">&#x27;s model. One place.</span></span><br><span class="line"><span class="string">Exec=/usr/bin/magpie app</span></span><br><span class="line"><span class="string">Icon=magpie</span></span><br><span class="line"><span class="string">Categories=Development;Utility;</span></span><br><span class="line"><span class="string">Terminal=false</span></span><br><span class="line"><span class="string">EOF</span></span><br><span class="line"><span class="string">&#125;</span></span><br></pre></td></tr></table></figure>
+
+<p>这里的sha256sums* 数组本身就是校验声明，于是不需要手动编写校验，具体机制大致如下：</p>
+<ol>
+<li>合并生效的 source 列表<ul>
+<li>公共的 source（LICENSE、图标）</li>
+<li>当前架构对应的 source_x86_64 或 source_aarch64</li>
+</ul>
+</li>
+<li>合并生效的校验和列表<ul>
+<li>sha256sums 对应公共 source</li>
+<li>sha256sums_x86_64 &#x2F; sha256sums_aarch64 对应当前架构的 source_*</li>
+<li>按数组位置一一对应。</li>
+</ul>
+</li>
+<li>在下载&#x2F;解压源码阶段自动比对</li>
+</ol>
+<h2 id="小结"><a href="#小结" class="headerlink" title="小结"></a>小结</h2><p>我比较懒就不小结了，总之PKGBUILD是比较容易理解和阅读的</p>
+
+    
+  </div>
+
+  
+  <!-- Post Copyright -->
+
+<div class="post-copyright">
+  <p class="copyright-item"><span>Author: </span><a href="https://lencelg.github.io">lencelg from Arcadia Bay</a></p>
+  <p class="copyright-item"><span>Link: </span><a href="https://lencelg.github.io/2027/01/02/%E5%BF%AB%E9%80%9F%E5%85%A5%E9%97%A8PKGBUILD/">https://lencelg.github.io/2027/01/02/%E5%BF%AB%E9%80%9F%E5%85%A5%E9%97%A8PKGBUILD/</a></p>
+  <p class="copyright-item"><span>License: </span><a rel="license" href="http://creativecommons.org/licenses/by-nc/4.0/" target="_blank">知识共享署名-非商业性使用 4.0 国际许可协议</a></p>
+</div>
+
+    
+
+  
+
+  
+  <footer class="post-footer">
+    
+    <div class="post-tags">
+      
+      <a href="/tags/arch/">arch</a>
+      
+    </div>
+    
+      
+  <nav class="post-nav">  
+      
+      
+      <a class="next" href="/2026/12/31/2026-%E6%80%BB%E7%BB%93/">  
+        <span class="next-text nav-default">2026 总结</span>  
+        <span class="prev-text nav-mobile">Next</span>  
+        <i class="iconfont icon-right"></i>  
+      </a>  
+      
+  </nav>  
+  
+
+  </footer>
+  
+
+</article>
+        </div>
+          
+  <div class="comments" id="comments">  
+      
+  </div>  
+  
+
+      </div>
+    </main>
+    <footer id="footer" class="footer">
+      <!-- Social Links -->
+
+<div class="social-links">
+  
+  
+  
+  
+  <a href="mailto:2223544759@qq.com" class="iconfont icon-email" title="email"></a>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  <a target="_blank" rel="noopener" href="https://github.com/lencelg" class="iconfont icon-github" title="github"></a>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+
+  
+</div>
+
+
+
+<div class="copyright">
+  <span class="power-by">
+    Powered by <a class="hexo-link" target="_blank" rel="noopener" href="https://hexo.io/">Hexo</a>
+  </span>
+  <span class="division">|</span>
+  <span class="theme-info">
+    Theme -
+    <a class="theme-link" target="_blank" rel="noopener" href="https://github.com/lencelg/even">Even</a>
+  </span>
+
+  <span class="copyright-year">
+    <span>
+      
+      &copy;
+      
+      2026 - 2027      
+    </span>
+
+    <span class="heart">
+      <i class="iconfont icon-heart"></i>
+    </span>
+
+    <span class="author">lencelg from Arcadia Bay</span>
+  </span>
+
+</div>
+
+    </footer>
+    <div class="back-to-top" id="back-to-top"> <i class="iconfont icon-up"></i> </div>
+  </div>
+    
+    
+    
+    
+    
+    
+    
+  
+
+  
+
+
+<script type="text/javascript" src="/lib/jquery/jquery.min.js"></script>
+
+<script type="text/javascript" src="/lib/slideout/slideout.js"></script>
+
+<script type="text/javascript" src="/lib/fancybox/jquery.fancybox.pack.js"></script>
+
+
+<!-- Mermaid diagram support -->
+
+<script type="module">
+  import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+  mermaid.initialize({
+    startOnLoad: true,
+    theme: 'default',
+    flowchart: { useMaxWidth: true, htmlLabels: true },
+    sequence: { useMaxWidth: true },
+    gantt: { useMaxWidth: true }
+  });
+</script>
+
+
+  <script type="text/javascript" src="/js/src/even.js?v=3.0.3"></script>
+</body>
+
+</html>
